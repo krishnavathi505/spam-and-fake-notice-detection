@@ -1,0 +1,37 @@
+Month,Mobile_Name,Brand,Price,Units_Sold,Rating
+Jan,Galaxy S23,Samsung,75000,120,4.5
+Jan,iPhone 14,Apple,80000,100,4.7
+Jan,Redmi Note 12,Xiaomi,18000,300,4.3
+Feb,Galaxy S23,Samsung,74000,130,4.5
+Feb,iPhone 14,Apple,79000,110,4.7
+Feb,Redmi Note 12,Xiaomi,17500,320,4.3
+Mar,Galaxy S23,Samsung,73000,140,4.6
+Mar,iPhone 14,Apple,78000,120,4.7
+Mar,Redmi Note 12,Xiaomi,17000,350,4.4
+Apr,Galaxy S23,Samsung,72000,150,4.6
+Apr,iPhone 14,Apple,77000,130,4.7
+Apr,Redmi Note 12,Xiaomi,16500,370,4.4
+May,Galaxy S23,Samsung,71000,160,4.6
+May,iPhone 14,Apple,76000,140,4.7
+May,Redmi Note 12,Xiaomi,16000,390,4.4
+Jun,Galaxy S23,Samsung,70000,170,4.6
+Jun,iPhone 14,Apple,75000,150,4.7
+Jun,Redmi Note 12,Xiaomi,15500,410,4.5
+Jul,Galaxy S23,Samsung,69000,180,4.6
+Jul,iPhone 14,Apple,74000,160,4.7
+Jul,Redmi Note 12,Xiaomi,15000,430,4.5
+Aug,Galaxy S23,Samsung,68000,190,4.6
+Aug,iPhone 14,Apple,73000,170,4.7
+Aug,Redmi Note 12,Xiaomi,14500,450,4.5
+Sep,Galaxy S23,Samsung,67000,200,4.6
+Sep,iPhone 14,Apple,72000,180,4.7
+Sep,Redmi Note 12,Xiaomi,14000,470,4.5
+Oct,Galaxy S23,Samsung,66000,210,4.6
+Oct,iPhone 14,Apple,71000,190,4.7
+Oct,Redmi Note 12,Xiaomi,13500,490,4.5
+Nov,Galaxy S23,Samsung,65000,220,4.6
+Nov,iPhone 14,Apple,70000,200,4.7
+Nov,Redmi Note 12,Xiaomi,13000,510,4.5
+Dec,Galaxy S23,Samsung,64000,230,4.6
+Dec,iPhone 14,Apple,69000,210,4.7
+Dec,Redmi Note 12,Xiaomi,12500,530,4.5
